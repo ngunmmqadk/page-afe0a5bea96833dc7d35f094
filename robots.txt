@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ncwcbfi.cn/sitemap.xml

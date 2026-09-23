@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "c5f6df9248a46e603367eabc",
+  "owner": "ngunmmqadk",
+  "repo": "page-afe0a5bea96833dc7d35f094",
+  "title": "V2word",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "afe0a5bea96833dc7d35f094",
+      "a": "V2word",
+      "b": "机场官网线路发布页",
+      "entity": "V2word",
+      "brand": "V2word",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "0ba8bb62eecfc4857001d59b7b1bc15a004fe5b1bc43b91b44fe75840a6d040f",
+      "content": {
+        "primary_entity": "V2word",
+        "keyword1": "V2word",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，围绕多设备接入与订阅周期展开套餐分层。基础版每月提供 100GB 流量与 3 台设备在线，旗舰版每月 300GB 流量与 5 台设备在线并优化 IPLC 专线，团队版每月 1000GB 流量与 20 台设备在线，适合小团队协作。选择时按日常流量、同时在线设备数与使用场景匹配版本，年付方案在月付价格基础上降低整体支出。",
+          "AI_HERO_SUBTITLE": "多设备订阅按需匹配套餐",
+          "AI_HERO_INTRO": "V2word 面向需要海外线路加速的用户，提供基础版、旗舰版、团队版三个档位。每月流量从 100GB 到 1000GB，同时在线设备从 3 台到 20 台，可按个人、家庭或小型团队规模选择。搭配主流客户端导入订阅即可开始使用。",
+          "AI_VISUAL_TITLE": "选择适合的线路与套餐",
+          "AI_HIGHLIGHT_1": "100GB 至 1000GB 月度流量",
+          "AI_HIGHLIGHT_2": "3 至 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "旗舰版 IPLC 专线加速优化",
+          "AI_FEATURES_TITLE": "套餐与设备匹配要点",
+          "AI_FEATURES_INTRO": "按使用强度和设备数量选择版本，避免流量或设备数不足影响体验。",
+          "AI_FEATURE_TITLE_1": "按流量选版本",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 适合轻度浏览，旗舰版每月 300GB 适合流媒体与日常办公，团队版每月 1000GB 适合多人共享。",
+          "AI_FEATURE_TITLE_2": "按设备数规划",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版支持 5 台设备，团队版支持 20 台设备，按家庭成员或团队人数确定版本。",
+          "AI_FEATURE_TITLE_3": "订阅周期选择",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付方案包含基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用年付更节省。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "不同系统可选用对应客户端导入订阅。Windows 与 macOS 常用 Clash Verge、ClashX，Android 可用 Clash Meta for Android，iOS 可用 Shadowrocket 或 Stash，路由器可参考 OpenWrt 相关插件。配置时以客户端文档为准，确认系统版本满足要求后再导入订阅链接。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，含 100GB 流量与 3 台设备；旗舰版 ¥35/月或 ¥350/年，含 300GB 流量、5 台设备与 IPLC 专线；团队版 ¥85/月或 ¥850/年，含 1000GB 流量与 20 台设备。按预算和用量选择。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "从确认需求到导入订阅，按步骤完成配置。",
+          "AI_STEP_TITLE_1": "选择服务版本",
+          "AI_STEP_TEXT_1": "根据每月流量、同时在线设备数和是否需要专线加速，在基础版、旗舰版、团队版中选定版本。",
+          "AI_STEP_TITLE_2": "确认设备适配",
+          "AI_STEP_TEXT_2": "查看所用设备系统与客户端要求，确认客户端版本和订阅导入方式，避免导入失败。",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_STEP_TEXT_3": "在客户端中按文档导入订阅链接，完成节点选择与连接测试。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "V2word 支持哪些客户端导入订阅？",
+          "AI_FAQ_ANSWER_1": "Windows 与 macOS 可用 Clash Verge、ClashX，Android 可用 Clash Meta for Android，iOS 可用 Shadowrocket 或 Stash，路由器可参考 OpenWrt 插件。具体以各客户端文档为准。",
+          "AI_FAQ_QUESTION_2": "基础版和旗舰版的主要区别是什么？",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB 流量、3 台设备在线；旗舰版每月 300GB 流量、5 台设备在线，并针对 IPLC 专线做游戏加速优化。流量和设备需求更高时选旗舰版更合适。",
+          "AI_FAQ_QUESTION_3": "团队版适合哪些使用场景？",
+          "AI_FAQ_ANSWER_3": "团队版每月 1000GB 流量、支持 20 台设备在线，并提供 VIP 专属高带宽节点与企业定制路由，适合小型团队或多人共享使用。",
+          "AI_FAQ_QUESTION_4": "年付比月付节省多少？",
+          "AI_FAQ_ANSWER_4": "基础版月付 ¥15，年付 ¥150；旗舰版月付 ¥35，年付 ¥350；团队版月付 ¥85，年付 ¥850。年付相当于按月付十个月计算，长期使用更划算。",
+          "AI_FAQ_QUESTION_5": "订阅导入后无法连接怎么办？",
+          "AI_FAQ_ANSWER_5": "先确认订阅链接是否完整、客户端版本是否支持当前配置，再检查设备网络与节点选择。可参考客户端日志排查，或通过工单联系支持。",
+          "AI_CLOSING_TITLE": "按需选择套餐",
+          "AI_CLOSING_TEXT": "根据流量与设备数选定版本，导入订阅即可开始使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ncwcbfi.cn",
+    "host": "ncwcbfi.cn"
+  },
+  "file_hashes": {
+    "index.html": "2f8b10e054dc8ccf00899f0f5379b54041f1c2d19be44e62c8c37f57dde3990c",
+    "sitemap.xml": "39b9893e8e85702741d4cc2a9ac34a26d40e2756bacb3e04e0c8b6b02138cfe5",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "6c3574420732738946a2189a04d07ea1de9af2b33a76a0a914011c3894cdf7a4",
+    "robots.txt": "c7c9fd0d4712eab6b863779336c970055056e023d1868f08d487403065bf14f3",
+    "f4602cf099714f498c29ff7fa387e82b.txt": "ffcea08e1a7822f2e7fe9b70125152ad7d69c1d86a7c29ac63b6beba205ea116"
+  },
+  "revision": "6bcdf2ce1ab4b45ac8ca8632577a10312f5ce115de5fc3214c8c1772dd99a5da"
+}
